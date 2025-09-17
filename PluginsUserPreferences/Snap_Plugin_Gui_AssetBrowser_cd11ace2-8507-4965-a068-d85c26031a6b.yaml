@@ -1,0 +1,8 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 2
+    values:
+      - Easy Lens/LensController 2.js
+      - Easy Lens/LensController.js
+  options: 4
